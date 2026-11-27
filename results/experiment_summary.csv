@@ -1,0 +1,11 @@
+,0
+Dataset,UCI Adult Census Income
+Original instances,48842
+Duplicates removed,52
+Final instances,48790
+Features,14
+Training instances,39032
+Testing instances,9758
+Random seed,42
+Test size,20%
+Overall winner by F1,Random Forest
