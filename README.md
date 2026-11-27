@@ -39,7 +39,7 @@ Final dataset size: 48,790 instances.
 
 c. GitHub Repository Link
 
-Repository URL: ADD YOUR GITHUB REPOSITORY LINK HERE
+Repository URL: https://github.com/2026ct05083/Adult-Income-Classification
 
 The repository contains:
 
